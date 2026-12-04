@@ -1,112 +1,342 @@
 @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap');
+/* PC */
+@media screen and (min-width: 768px) {
+    body {
+        max-width: 900px;
+        margin: auto;
+        padding-left: 20px;
+        padding-right: 20px;
+        line-height: 1.5;
+        /* background-color: #faf6f1; */
+        background-color: #fffefd;
+        font-family: "Noto Serif JP";
+        font-weight: 200;
+        color: #4c4c4c;
+    }
 
-body {
-    max-width: 900px;
-    margin: auto;
-    padding-left: 20px;
-    padding-right: 20px;
-    line-height: 1.5;
-    /* background-color: #faf6f1; */
-    background-color: #fffefd;
-    font-family: "Noto Serif JP";
-    font-weight: 200;
-    color: #4c4c4c;
-}
+    a {
+        text-decoration: none;
+    }
 
-a {
-    text-decoration: none;
-}
+    .depth0 {
+        padding: 15px;
+        margin: 0;
+    }
 
-.depth0 {
-    padding: 15px;
-    margin: 0;
-}
+    .depth1 {
+        padding-top: 10px;
+        padding-left: 0px;
+        list-style: none;
+        padding-bottom: 10px;
+    }
 
-.depth1 {
-    padding-top: 10px;
-    padding-left: 0px;
-    list-style: none;
-    padding-bottom: 10px;
-}
+    .contact {
+        height: 30px;
 
-.contact {
-    height: 30px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
 
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
+    .gitLink {
+        text-decoration: none;
+        color: rgb(85, 60, 105);
+        text-shadow: 0 0 1px rgb(212, 212, 212);
+    }
 
-.gitLink {
-    text-decoration: none;
-    color: rgb(85, 60, 105);
-    text-shadow: 0 0 1px rgb(212, 212, 212);
-}
+    .gitLogo {
+        width: 30px;
+        height: 30px;
+    }
 
-.gitLogo {
-    width: 30px;
-    height: 30px;
-}
+    ::marker {
+        font-size: 9px;
+        color: #686868;
+    }
 
-::marker {
-    font-size: 9px;
-    color: #686868;
-}
+    ul {
+        list-style-type: circle;
+    }
 
-ul {
-    list-style-type: circle;
-}
+    .gitLink:hover {
+        text-decoration: underline;
+    }
 
-.gitLink:hover {
-    text-decoration: underline;
-}
+    .fileLink {
+        text-shadow: 0 0 2px rgba(232, 206, 215, 0.748);
+        /* color: rgb(219, 106, 153); */
+        color: rgb(222, 102, 108);
+        /* color: rgb(93, 155, 79); */
+    }
 
-.fileLink {
-    text-shadow: 0 0 2px rgba(232, 206, 215, 0.748);
-    /* color: rgb(219, 106, 153); */
-    color: rgb(222, 102, 108);
-    /* color: rgb(93, 155, 79); */
-}
-
-/* .fileLink:visited {
+    /* .fileLink:visited {
     color: rgb(215, 111, 155);
 } */
 
-.modDate {
-    font-size: 9px;
-    text-shadow: 0 0 8px rgb(223, 223, 223);
+    .modDate {
+        font-size: 9px;
+        text-shadow: 0 0 8px rgb(223, 223, 223);
+    }
+
+    .title {
+        text-align: center
+    }
+
+    .mainpart {
+        font-size: 13px;
+        background-color: #fffefc;
+        /* background-color: #faf5f2; */
+        /* background-color: #faf7f4; */
+        box-shadow: 0 0 6px rgb(209, 209, 208);
+        border-radius: 10px;
+        padding-left: 15px;
+    }
+
+    .subject {
+        color: #515151;
+        font-size: 10px;
+        width: 80%;
+        overflow-wrap: anywhere;
+    }
+
+    .nodetitle {
+        /* width: 80%; */
+        vertical-align: -2px;
+    }
+
+    .directory {
+        list-style: none;
+    }
+
+    .directoryDash {
+        color: #70635b;
+    }
 }
 
-.title {
-    text-align: center
+/* Tablet */
+@media screen and (max-width: 768px) {
+    body {
+        /* max-width: 900px; */
+        margin: auto;
+        /* padding-left: 20px; */
+        /* padding-right: 20px; */
+        /* width: 100%; */
+        line-height: 1.5;
+        /* background-color: #faf6f1; */
+        background-color: #fffefd;
+        font-family: "Noto Serif JP";
+        font-weight: 200;
+        color: #4c4c4c;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .depth0 {
+        padding: 15px;
+        margin: 0;
+    }
+
+    .depth1 {
+        padding-top: 10px;
+        padding-left: 0px;
+        list-style: none;
+        padding-bottom: 10px;
+    }
+
+    .contact {
+        height: 30px;
+
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .gitLink {
+        text-decoration: none;
+        color: rgb(85, 60, 105);
+        text-shadow: 0 0 1px rgb(212, 212, 212);
+    }
+
+    .gitLogo {
+        width: 30px;
+        height: 30px;
+    }
+
+    ::marker {
+        font-size: 9px;
+        color: #686868;
+    }
+
+    ul {
+        list-style-type: circle;
+    }
+
+    .gitLink:hover {
+        text-decoration: underline;
+    }
+
+    .fileLink {
+        text-shadow: 0 0 2px rgba(232, 206, 215, 0.748);
+        /* color: rgb(219, 106, 153); */
+        color: rgb(222, 102, 108);
+        /* color: rgb(93, 155, 79); */
+    }
+
+    /* .fileLink:visited {
+    color: rgb(215, 111, 155);
+} */
+
+    .modDate {
+        font-size: 9px;
+        text-shadow: 0 0 8px rgb(223, 223, 223);
+    }
+
+    .title {
+        text-align: center
+    }
+
+    .mainpart {
+        font-size: 13px;
+        background-color: #fffefc;
+        /* background-color: #faf5f2; */
+        /* background-color: #faf7f4; */
+        /* box-shadow: 0 0 6px rgb(209, 209, 208); */
+        border-radius: 10px;
+        padding-left: 15px;
+    }
+
+    .subject {
+        color: #515151;
+        font-size: 10px;
+        width: 80%;
+        overflow-wrap: anywhere;
+    }
+
+    .nodetitle {
+        /* width: 80%; */
+        vertical-align: -2px;
+    }
+
+    .directory {
+        list-style: none;
+    }
+
+    .directoryDash {
+        color: #70635b;
+    }
 }
 
-.mainpart {
-    font-size: 13px;
-    background-color: #fffefc;
-    /* background-color: #faf5f2; */
-    /* background-color: #faf7f4; */
-    box-shadow: 0 0 6px rgb(209, 209, 208);
-    border-radius: 10px;
-    padding-left: 15px;
-}
+/* SmartPhone */
+@media screen and (max-width: 480px) {
+    body {
+        /* max-width: 900px; */
+        margin: auto;
+        /* padding-left: 20px; */
+        /* padding-right: 20px; */
+        /* width: 100%; */
+        line-height: 1.5;
+        /* background-color: #faf6f1; */
+        background-color: #fffefd;
+        font-family: "Noto Serif JP";
+        font-weight: 200;
+        color: #4c4c4c;
+    }
 
-.subject {
-    color: #515151;
-    font-size: 10px;
-    width: 80%;
-    overflow-wrap: anywhere;
-}
+    a {
+        text-decoration: none;
+    }
 
-.nodetitle {
-    /* width: 80%; */
-    vertical-align: -2px;
-}
+    .depth0 {
+        padding: 15px;
+        margin: 0;
+    }
 
-.directory {
-    list-style: none;
-}
+    .depth1 {
+        padding-top: 10px;
+        padding-left: 0px;
+        list-style: none;
+        padding-bottom: 10px;
+    }
 
-.directoryDash {
-    color: #70635b;
+    .contact {
+        height: 30px;
+
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .gitLink {
+        text-decoration: none;
+        color: rgb(85, 60, 105);
+        text-shadow: 0 0 1px rgb(212, 212, 212);
+    }
+
+    .gitLogo {
+        width: 30px;
+        height: 30px;
+    }
+
+    ::marker {
+        font-size: 9px;
+        color: #686868;
+    }
+
+    ul {
+        list-style-type: circle;
+    }
+
+    .gitLink:hover {
+        text-decoration: underline;
+    }
+
+    .fileLink {
+        text-shadow: 0 0 2px rgba(232, 206, 215, 0.748);
+        /* color: rgb(219, 106, 153); */
+        color: rgb(222, 102, 108);
+        /* color: rgb(93, 155, 79); */
+    }
+
+    /* .fileLink:visited {
+    color: rgb(215, 111, 155);
+} */
+
+    .modDate {
+        font-size: 9px;
+        text-shadow: 0 0 8px rgb(223, 223, 223);
+    }
+
+    .title {
+        text-align: center
+    }
+
+    .mainpart {
+        font-size: 13px;
+        background-color: #fffefc;
+        /* background-color: #faf5f2; */
+        /* background-color: #faf7f4; */
+        /* box-shadow: 0 0 6px rgb(209, 209, 208); */
+        border-radius: 10px;
+        padding-left: 15px;
+    }
+
+    .subject {
+        color: #515151;
+        font-size: 10px;
+        width: 80%;
+        overflow-wrap: anywhere;
+    }
+
+    .nodetitle {
+        /* width: 80%; */
+        vertical-align: -2px;
+    }
+
+    .directory {
+        list-style: none;
+    }
+
+    .directoryDash {
+        color: #70635b;
+    }
 }
